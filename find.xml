@@ -3,6 +3,7 @@
     <option name="customScope" value="Project Files" />
     <option name="defaultScopeName" value="Project Files" />
     <option name="SEARCH_SCOPE" value="Project Files" />
+    <option name="FILE_MASK" value="*.xml" />
     <mask>*.css</mask>
     <mask>*.html</mask>
     <mask>*.jsp</mask>
@@ -32,8 +33,8 @@
     <mask>*VM.kt</mask>
     <mask>*.kts</mask>
     <mask>*.kt</mask>
-    <mask>*.xml</mask>
     <mask>bene_*.xml</mask>
     <mask>bank_*.xml</mask>
+    <mask>*.xml</mask>
   </component>
 </application>
