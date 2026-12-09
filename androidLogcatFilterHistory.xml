@@ -1,8 +1,9 @@
 <application>
   <component name="AndroidLogcatFilterHistory">
-    <option name="mostRecentlyUsed" value="package:mine fatal" />
+    <option name="mostRecentlyUsed" value="package:mine onCre" />
     <option name="nonFavorites">
       <list>
+        <option value="package:mine onCre" />
         <option value="package:mine fatal" />
         <option value="package:mine onCreate" />
         <option value="fatal" />
@@ -22,7 +23,6 @@
         <option value="package:mine tag:EsimLandingFragment" />
         <option value="package:mine recy" />
         <option value="package:mine onCrea" />
-        <option value="package:mine tag: AASD" />
       </list>
     </option>
   </component>
