@@ -1,8 +1,9 @@
 <application>
   <component name="AndroidLogcatFilterHistory">
-    <option name="mostRecentlyUsed" value="package:mine onCrea" />
+    <option name="mostRecentlyUsed" value="package:mine fata" />
     <option name="nonFavorites">
       <list>
+        <option value="package:mine fata" />
         <option value="package:mine onCrea" />
         <option value="package:mine onCre" />
         <option value="package:mine fatal" />
@@ -22,7 +23,6 @@
         <option value="package:com.SingTel.mWallet.dev tag:TILE" />
         <option value="package:mine WAPR" />
         <option value="package:mine tag:EsimLandingFragment" />
-        <option value="package:mine recy" />
       </list>
     </option>
   </component>
