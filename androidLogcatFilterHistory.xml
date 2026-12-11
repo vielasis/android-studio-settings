@@ -1,8 +1,10 @@
 <application>
   <component name="AndroidLogcatFilterHistory">
-    <option name="mostRecentlyUsed" value="package:mine oncre" />
+    <option name="mostRecentlyUsed" value="package:mine tag:FormHostMediator" />
     <option name="nonFavorites">
       <list>
+        <option value="package:mine tag:FormHostMediator" />
+        <option value="package:mine " />
         <option value="package:mine oncre" />
         <option value="package:mine fata" />
         <option value="package:mine onCrea" />
@@ -11,7 +13,6 @@
         <option value="package:mine onCreate" />
         <option value="fatal" />
         <option value="package:mine tag:AppUpdateHook" />
-        <option value="package:mine " />
         <option value="package:mine Marketing" />
         <option value="package:mine MarketingP" />
         <option value="package:mine MinH" />
@@ -22,7 +23,6 @@
         <option value="package:mine on" />
         <option value="package:mine initialize" />
         <option value="package:com.SingTel.mWallet.dev tag:TILE" />
-        <option value="package:mine WAPR" />
       </list>
     </option>
   </component>
