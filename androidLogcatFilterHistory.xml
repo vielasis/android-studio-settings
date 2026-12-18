@@ -1,8 +1,11 @@
 <application>
   <component name="AndroidLogcatFilterHistory">
-    <option name="mostRecentlyUsed" value="package:mine tag:FormHostMediator" />
+    <option name="mostRecentlyUsed" value="package:mine tag:CoachMarks" />
     <option name="nonFavorites">
       <list>
+        <option value="package:mine tag:CoachMarks" />
+        <option value="package:mine tag:Co" />
+        <option value="package:mine tag:C" />
         <option value="package:mine tag:FormHostMediator" />
         <option value="package:mine " />
         <option value="package:mine oncre" />
@@ -20,9 +23,6 @@
         <option value="package:mine tag:NOF_SDK " />
         <option value="package:mine debit" />
         <option value="package:mine RemitVM" />
-        <option value="package:mine on" />
-        <option value="package:mine initialize" />
-        <option value="package:com.SingTel.mWallet.dev tag:TILE" />
       </list>
     </option>
   </component>
