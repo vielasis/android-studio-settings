@@ -1,13 +1,18 @@
 <application>
   <component name="AndroidLogcatFilterHistory">
-    <option name="mostRecentlyUsed" value="package:mine tag:CoachMarks" />
+    <option name="mostRecentlyUsed" value="package:mine tag:HomeViewModel tag:HomeFragment2 " />
     <option name="nonFavorites">
       <list>
+        <option value="package:mine tag:HomeViewModel tag:HomeFragment2 " />
+        <option value="package:mine tag:HomeViewModel,HomeFragmen2" />
+        <option value="package:mine tag:HomeViewModel " />
+        <option value="package:mine ready" />
+        <option value="package:mine " />
+        <option value="package:mine" />
         <option value="package:mine tag:CoachMarks" />
         <option value="package:mine tag:Co" />
         <option value="package:mine tag:C" />
         <option value="package:mine tag:FormHostMediator" />
-        <option value="package:mine " />
         <option value="package:mine oncre" />
         <option value="package:mine fata" />
         <option value="package:mine onCrea" />
@@ -18,11 +23,6 @@
         <option value="package:mine tag:AppUpdateHook" />
         <option value="package:mine Marketing" />
         <option value="package:mine MarketingP" />
-        <option value="package:mine MinH" />
-        <option value="package:mine onCreat" />
-        <option value="package:mine tag:NOF_SDK " />
-        <option value="package:mine debit" />
-        <option value="package:mine RemitVM" />
       </list>
     </option>
   </component>
